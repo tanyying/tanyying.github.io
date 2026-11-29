@@ -22,3 +22,10 @@ overrides:
     upstream_sha256: 901c87d2e97fea8a679d811e83893267b10eec6ae65b34aee95d8948c5c56c2a
     local_sha256: 63845015fc64dac82190c64f4c00524f9574f5e1ca96e9815bd5129e2a0fe6a6
     acknowledged_at: "2026-11-26"
+  _includes/cv/render.liquid:
+    owner: al_folio_cv
+    gem_version: 1.0.2
+    upstream_path: templates/cv/render.liquid
+    upstream_sha256: eaff444ab8d7407008e422ecc4be3c56c586fe2397951d54dbfb6aef7fc2eac0
+    local_sha256: d6c7605f0c021bf39efcc639489e5bf033c1d6fb519290fbfa03b198f0d93af4
+    acknowledged_at: "2026-11-28"

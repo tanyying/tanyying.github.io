@@ -148,6 +148,7 @@ cv:
       - bullet: "**Head of Registration**, Krispy Kreme Joy Run 2017 (2016–2017)."
 
     Technical Skills:
+      - heading: Experimental Skills
       - label: Materials synthesis
         details: Impregnation, pyrolysis, hydrothermal carbonization, chemical and physical activation, composite fabrication.
       - label: Waste valorization
@@ -160,6 +161,7 @@ cv:
         details: Design of experiments (DoE) using Design-Expert.
       - label: Sustainability and feasibility assessment
         details: Techno-economic analysis, phytotoxicity testing.
+      - heading: Computational Skills
       - label: Programming
         details: Python.
       - label: Machine learning
@@ -168,8 +170,10 @@ cv:
         details: DFT (Gaussian, GaussView), xTB.
       - label: Agentic AI
         details: Claude Code, Codex.
-      - label: Data analysis and scientific visualization
+      - heading: Data Analysis and Scientific Visualization
+      - label: Tools
         details: Origin (OriginLab), GraphPad Prism.
+      - heading: Additional Skills
       - label: Software
         details: Microsoft Office (Word, Excel, PowerPoint, OneNote), Autodesk AutoCAD.
       - label: Languages
