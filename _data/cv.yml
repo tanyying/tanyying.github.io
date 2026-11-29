@@ -146,3 +146,31 @@ cv:
       - bullet: "**Treasurer**, College Action Committee, Tuanku Bahiyah Residential College (2017–2018)."
       - bullet: "**Director**, Residential College Interaction Week (Sep 2017)."
       - bullet: "**Head of Registration**, Krispy Kreme Joy Run 2017 (2016–2017)."
+
+    Technical Skills:
+      - label: Materials synthesis
+        details: Impregnation, pyrolysis, hydrothermal carbonization, chemical and physical activation, composite fabrication.
+      - label: Waste valorization
+        details: Upcycling waste materials into adsorbents for environmental applications.
+      - label: Adsorption and water treatment
+        details: Removal of PFAS, gadolinium, dyes, and pharmaceutical pollutants from water; isotherm, kinetic, and thermodynamic modeling; regeneration and reusability testing.
+      - label: Chemical analysis and materials characterization
+        details: LC-MS, GC-MS, HPLC, UV-vis spectroscopy, FTIR, NMR, XRD, SEM-EDX, BET/BJH, VSM, elemental analysis.
+      - label: Experimental design and optimization
+        details: Design of experiments (DoE) using Design-Expert.
+      - label: Sustainability and feasibility assessment
+        details: Techno-economic analysis, phytotoxicity testing.
+      - label: Programming
+        details: Python.
+      - label: Machine learning
+        details: Bayesian optimization and active learning workflows for materials design.
+      - label: Computational chemistry
+        details: DFT (Gaussian, GaussView), xTB.
+      - label: Agentic AI
+        details: Claude Code, Codex.
+      - label: Data analysis and scientific visualization
+        details: Origin (OriginLab), GraphPad Prism.
+      - label: Software
+        details: Microsoft Office (Word, Excel, PowerPoint, OneNote), Autodesk AutoCAD.
+      - label: Languages
+        details: English (full professional proficiency), Mandarin (native), Malay (full professional proficiency), Spanish (limited working proficiency).
