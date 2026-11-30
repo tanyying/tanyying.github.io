@@ -2,7 +2,7 @@
 layout: page
 title: "Commun-AI-ty: explaining AI in science"
 description: A Schmidt Sciences-funded workshop I lead on science communication for AI-driven research (2025–2026).
-importance: 1
+importance: 2
 category: outreach
 ---
 
